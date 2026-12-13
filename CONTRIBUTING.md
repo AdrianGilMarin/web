@@ -1,4 +1,4 @@
-﻿# Guía de contribución
+# Guía de contribución
 
 Gracias por colaborar en este proyecto. Para mantener el historial limpio, sigue estas normas:
 
