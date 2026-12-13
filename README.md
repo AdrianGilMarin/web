@@ -6,4 +6,5 @@ La web publicada está disponible en [https://adrian.alwaysdata.net/web/](https:
 
 ## Clonar la web
 
-Usa `git clone alwaysdata:repos/web.git` con tu clave pública registrada en Alwaysdata.
+Registra tu clave pública en GitHub y usa
+`git clone git@github.com:AdrianGilMarin/web.git`.
